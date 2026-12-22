@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+/* LearnFlow Visual Design System Tokens */
+@theme {
+  /* Surfaces */
+  --color-canvas: #F9F8F6;
+  --color-surface: #FFFFFF;
+  --color-subtle: #F2F0EC;
+
+  /* Borders */
+  --color-border: #E5E2DC;
+  --color-border-strong: #D1CCC2;
+
+  /* Typography Ink */
+  --color-ink: #18181B;
+  --color-ink-secondary: #57534E;
+  --color-ink-muted: #A8A29E;
+
+  /* Brand Accent (Deep Forest Pine) */
+  --color-accent: #1E4D40;
+  --color-accent-hover: #163B31;
+  --color-accent-soft: #EAF2EF;
+
+  /* Semantic States */
+  --color-success: #1E6B45;
+  --color-success-soft: #EAF5EF;
+  --color-warning: #9A5B13;
+  --color-warning-soft: #FDF4E7;
+  --color-danger: #B42318;
+  --color-danger-soft: #FEF2F2;
+  --color-info: #1D4E89;
+  --color-info-soft: #EEF4FA;
+
+  /* Fonts */
+  --font-serif: "Source Serif 4", Georgia, Cambria, serif;
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Elevation (restrained) */
+  --shadow-popover: 0 2px 8px rgba(24, 24, 27, 0.06), 0 1px 2px rgba(24, 24, 27, 0.04);
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+  }
+
+  h1, h2 {
+    font-family: var(--font-serif);
+    letter-spacing: -0.015em;
+  }
+
+  button, a, input, textarea, select {
+    &:focus-visible {
+      outline: 2px solid var(--color-accent);
+      outline-offset: 2px;
+    }
+  }
+}

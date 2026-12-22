@@ -1,0 +1,25 @@
+# Python
+backend/venv/
+__pycache__/
+*.py[cod]
+*.sqlite3
+*.db
+
+# Environment variables
+.env
+backend/.env
+frontend/.env
+
+# Local data & uploads
+backend/uploads/*
+!backend/uploads/.gitkeep
+backend/chroma_db/
+
+# Node / Vite
+frontend/node_modules/
+frontend/dist/
+
+# OS & Editors
+.DS_Store
+.vscode/
+.idea/

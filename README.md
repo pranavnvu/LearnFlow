@@ -127,7 +127,7 @@ Press `Ctrl+C` to stop both servers cleanly.
 Make sure [Ollama](https://ollama.com/) is installed and running:
 
 ```bash
-ollama pull qwen3:8b
+ollama pull qwen3.5:9b
 ollama pull nomic-embed-text
 ```
 
